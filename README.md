@@ -2,7 +2,7 @@
 **Website Link** _https://christabirthdays.netlify.app/index.html_
 
 A multi-page birthday website built as a present for a friend, with mini-games, live leaderboards and shared memories.
-
+**Note:** Supabase is disabled currently for this project to protect from attacks, as a result many features/functions mentioned below cannot be demonstrated from the link above.
 ## Features
 
 | Feature | What it does |
